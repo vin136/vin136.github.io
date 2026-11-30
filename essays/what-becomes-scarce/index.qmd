@@ -1,0 +1,139 @@
+---
+title: "What Becomes Scarce When Intelligence Is Cheap"
+description: "Why your manager might outlast you."
+date: 2026-11-29
+toc: false
+title-block-banner: true
+---
+
+I recently watched [Victor Patrascan perform a set about Spain](https://www.youtube.com/watch?v=o1CWbiSGEZ8). He moved from unaffordable rent to tourism, immigration, investment funds, and the far right. The set was funny because the connections were recognizable, but also because none of the problems sounded technically difficult.
+
+Spain knows how to build an apartment.
+
+Most people in tech have heard the Colossus story: xAI assembled the supporting facility and a cluster of 100,000 GPUs in Memphis in 122 days. Spain, meanwhile, has accumulated a shortage of hundreds of thousands of homes. The [OECD reports](https://www.oecd.org/en/publications/oecd-economic-surveys-spain-2025_abc5c435-en/full-report/sustaining-growth-and-achieving-fiscal-sustainability_ab211a46.html) that obtaining a housing permit can take two years across municipal, regional, and national authorities.
+
+Why can one group assemble one of the world's largest computing systems in four months while an entire country struggles to produce a familiar object?
+
+The comparison is imperfect. Colossus occupied a former factory, consumed extraordinary capital, and pursued one objective. Its speed also came with disputes about power and environmental costs. A house must exist inside a city, not merely on a construction schedule.
+
+But these differences contain the answer.
+
+Colossus had concentrated capital, authority, and accountability. Housing crosses landowners, developers, lenders, tenants, existing homeowners, neighbourhood groups, municipalities, regional governments, and the national government. Each holds something the others need. Each also has a different objective function.
+
+![Execution speed depends on the coordination graph, not only technical difficulty.](assets/coordination-graphs.svg){fig-alt="Colossus is shown as a central xAI node coordinating a facility, GPUs, power, and networking. Housing is shown as new homes surrounded by landowners, lenders, developers, municipalities, residents, regional government, and homeowners connected through approvals and negotiations."}
+
+We can model both projects as computation graphs. The mistake is not thinking in graphs. It is assuming that cognition is the expensive node on every critical path.
+
+Make one node a thousand times faster and the graph accelerates only until it reaches the next weak link. In Spain, better construction technology cannot manufacture development rights. A better permitting model cannot decide which local objections should be overruled. More accurate forecasts cannot determine who should absorb lower property values, higher taxes, denser streets, or a longer commute.
+
+These are not unanswered questions. They are conflicts between answers.
+
+[*Messy Jobs*](https://messyjobs.ai/), by Luis Garicano, Jin Li, and Yanhui Wu, gave me a useful way to think about this distinction. AI makes cognitive work cheap. It does not make the political and relational work around it cheap.
+
+## When the information already exists
+
+Suppose I want to buy a used GPU from a coworker. I would pay as much as $700. He would sell it for anything above $500. A trade should happen. There is a $200 interval in which both of us are better off.
+
+Neither of us wants to reveal our number. If I admit that I would pay $700, I may pay close to $700. If he admits that he would accept $500, he may receive close to $500.
+
+We could give the negotiation to an extraordinarily capable agent. It knows the market price of every GPU, our incomes, our previous purchases, and every comparable transaction. It asks each of us for our private number and promises to choose the right price.
+
+Why should either of us answer honestly?
+
+The agent can estimate our numbers more accurately. It cannot remove our incentive to misstate them.
+
+The GPU is not special. It is just small enough to make the problem visible. A candidate does not reveal the lowest salary she would accept. A company does not reveal the highest salary it would approve. A platform team asked to absorb urgent work has reasons to overstate its cost. A company negotiating for scarce electricity does not reveal how much a delay would cost it, while the utility does not reveal the cheapest accommodation it could make. Countries negotiating over trade, emissions, or military support possess private constraints and reasons to exaggerate them.
+
+At every scale, information needed for the best collective decision is held by someone who may lose by revealing it.
+
+Economics has a precise result for the simplest version of this problem. In 1983, Roger Myerson and Mark Satterthwaite [proved](https://www.cs.princeton.edu/courses/archive/spr10/cos444/papers/myerson_satterthwaite83.pdf) that when a buyer and seller privately know what a trade is worth to them, no mechanism can always make honest reporting optimal, keep participation voluntary, trade whenever the buyer values the object more, and balance its budget.
+
+The salary, electricity, and international examples are not literal applications of the theorem. They contain more parties, institutions, and repeated interactions. But they share the strategic structure isolated by the theorem. Intelligence is not missing. The information exists, but truthfully revealing it changes the outcome against the person who holds it.
+
+More inference does not remove this constraint. A model may estimate private values, make concealment harder, or recommend a good compromise. It cannot turn parties with different interests into one optimizing process merely by becoming a smarter coordinator.
+
+## What an organization buys
+
+A firm does not solve this impossibility. It relaxes some of its requirements.
+
+Inside a firm, every allocation need not be voluntary. A manager can assign an engineer to the less interesting project because it matters more to the company. The result need not be globally optimal. A decision that is good enough and made today may be worth more than the best decision found six months later. The firm can also subsidize cooperation across time. Someone who loses one argument may receive scope, headcount, or support in the next.
+
+Markets require agreement at the boundary of each transaction. Organizations replace some of those agreements with authority. They make that authority tolerable through compensation, reputation, and a shared future.
+
+The hardest technical programs I have seen do not fail because nobody can generate a plausible plan. They fail at the boundaries between groups.
+
+The research team wants to change the model architecture. The infrastructure team wants a stable interface. Finance wants the cluster released. Product wants the date preserved. Security wants another review. Each position can be locally rational. The project still needs one global action.
+
+AI can simulate the alternatives, summarize the disagreement, estimate the cost, and draft the migration plan. It cannot make the objective functions identical.
+
+Someone must decide which uncertainty can be tolerated, which group absorbs the cost, and which promise will be kept later in exchange for cooperation now. The decision then has to survive contact with the people who lost.
+
+This is what I mean by a manager in the truest sense. The title is incidental. It can be a director, a technical lead, an unusually effective individual contributor, or a founder. The role begins where the specification ends.
+
+Many managers mostly aggregate status and route information. That part of the job is exposed. AI may replace the person who prepares a decision before it replaces the person who can make the decision stick.
+
+Making a decision stick is not the same as having the power to announce it. If people expect decisions to be arbitrary, disclosures become strategic. Bad news travels slowly. Teams protect themselves with inflated estimates and local buffers. Formal authority remains, but its usable bandwidth shrinks.
+
+## The price of organizational memory
+
+AI creates a sharper version of this problem inside the firm.
+
+Much of an engineer's useful context remains private: conversations with coding agents, debugging paths, abandoned hypotheses, informal messages, estimates, uncertainties, and the reasoning behind a decision. In my experience, people do not naturally volunteer their complete conversation histories to a team database.
+
+From the team's perspective, they probably should. If these traces were pooled, an agent could turn tacit knowledge into organizational memory. The next engineer could ask why an approach failed, when a dependency changed, or what assumption produced a design choice. Knowledge that now disappears when someone changes teams could compound instead.
+
+But the team optimum creates an individual loss.
+
+A private conversation becomes legible to managers and colleagues. An agent can infer how long a task took, when an engineer first noticed a risk, which alternatives were attempted, and whether private uncertainty matched the public status report. Tacit knowledge that gave the engineer bargaining power becomes a company asset. Unfinished thoughts become durable evidence that may later be judged without their original context.
+
+Managers face the same incentive. They do not share every conversation with senior leadership, every concern about an employee, or every political constraint behind a decision. Some secrecy protects confidentiality and room to negotiate. Some preserves information rents.
+
+The conflict is not knowledge sharing versus ignorance. It is organizational memory versus personal privacy, autonomy, and bargaining power.
+
+AI changes the stakes because the record becomes queryable. A manager no longer needs time to read thousands of messages. An agent can answer, "When did this team first know the launch was at risk?" The same database that helps an engineer recover a forgotten decision can help management reconstruct the engineer's effort, judgment, and candour.
+
+[Interviews across 58 companies](https://www.anthropic.com/research/working-with-ai) describe this shift directly. One engineering executive said workers increasingly need to make their work legible not only to managers, but to the agents their managers use. Interviewees saw both more accurate feedback and a possible "panopticon effect." A [meta-analysis of electronic performance monitoring](https://onlinelibrary.wiley.com/doi/full/10.1111/peps.12514), covering 94 samples and more than 23,000 workers, found no evidence of improved performance, but did find higher stress.
+
+This creates a perverse possibility: the system with access to the most information may produce less honest information. If every exploratory thought can later be queried as evidence, people will sanitize the trace before sharing it. The organization captures more data and less truth.
+
+The obvious architecture diagram is easy: connect the model to Slack. The real design problem is deciding who owns the resulting memory, who may query it, which inferences are permitted, how context is preserved, and what can be forgotten. Those are questions of governance. The model makes them unavoidable; it does not answer them.
+
+## Trust beyond the contract
+
+Organizations have another way to elicit cooperation: repeated relationships.
+
+Trust does not make interests identical. It changes their time horizon. I may reveal information that weakens my position today if I expect fair treatment across many future decisions. A relationship accumulates evidence about who absorbed a loss, who kept a promise, and who exploited an informational advantage when they had one.
+
+This history acts like a contract for events no contract could enumerate.
+
+[Jensen Huang described NVIDIA's relationship with TSMC](https://fight.fudgie.org/search/show/lf/episode/20260323_Mon_vif8NQcjVf0) in striking terms. Over three decades, he said, the companies had done tens or hundreds of billions of dollars of business without a master contract. Sometimes NVIDIA received the better outcome and sometimes TSMC did. He called the trust between them an intangible technology.
+
+Purchase orders and operational commitments still exist. Two public companies do not move billions of dollars on a friendly nod. But no document can specify how they should respond to every shortage, emergency wafer request, pricing dispute, or investment whose value depends on continued cooperation.
+
+Those residual cases are governed by the memory of previous ones.
+
+NVIDIA's recent leadership crisis exposed the other side of this arrangement. When Huang left and was [reinstated eleven days later](https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d56080ad-0d8b-401a-b284-e3308341659a.pdf), supporters argued that some important relationships belonged partly to him rather than to NVIDIA. Elon Musk claimed that several supply agreements rested on a handshake with Huang. That broader claim is difficult to verify, but Huang's account of TSMC establishes at least one important instance of the underlying mechanism.
+
+Personal trust can let an organization coordinate beyond what formal contracts can support. It can also make one person difficult to replace. The same relational capital that improves execution becomes key-person risk and, eventually, a governance problem.
+
+Trust is not free coordination. It is coordination purchased through repeated exposure.
+
+## The bottleneck moves
+
+Software engineers already have a model for what happens when one part of a system becomes arbitrarily fast. Amdahl's law says that speedup is bounded by the part that remains serial.
+
+If cognition occupies 90 percent of a process and coordination occupies 10 percent, making cognition one hundred times faster does not make the process one hundred times faster. It makes it roughly nine times faster. Coordination then accounts for almost all the remaining time.
+
+![With ten percent serial coordination, total speedup approaches a ceiling of ten even as cognition becomes arbitrarily fast.](assets/amdahl-coordination.svg){fig-alt="A line chart shows total process speedup increasing toward a ten-times ceiling while cognition speedup grows from one to one thousand times."}
+
+The economy is not a static program, so the arithmetic should not be taken literally. The structural point survives. As cognition gets cheaper, the steps requiring agreement, implementation, physical action, and accountability become a larger fraction of the cost.
+
+The bottleneck may tighten further because cheap cognition generates more possible actions. If AI produces ten promising drug candidates where we previously had one, clinical trials do not become ten times faster. We get a longer queue for patients, capital, regulatory attention, and human judgment. Abundant answers increase the value of choosing the right questions and assembling the people required to act on them.
+
+This is why I am skeptical of both extremes in the AI productivity debate. Cheap cognition will remove real constraints, widen access to expertise, and make small groups capable of much more. But cognition does not sit on every critical path.
+
+Every removed constraint reveals the next one.
+
+For a large class of problems, the next constraint is the capacity to elicit information from people with reasons to hide it, make decisions across incompatible goals, preserve cooperation after the decision, and remain accountable for the result.
+
+We can mass-produce proposals. We cannot yet mass-produce the trusted right to choose among them.

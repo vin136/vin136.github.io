@@ -9,7 +9,7 @@ page-layout: full
 
 ::: {.essays-index}
 ::: {.essays-label}
-Essays / 00
+Essays / 01
 :::
 
 # Essays
@@ -17,10 +17,16 @@ Essays / 00
 ::: {.essays-rule aria-hidden="true"}
 :::
 
-::: {.essays-empty}
-## Nothing published yet.
-
-This section is for developed, standalone pieces. Shorter and unfinished ideas live in [Chain of Thought](posts.html).
+::: {.essays-list}
+<a class="essay-entry" href="essays/what-becomes-scarce/" aria-label="Read What Becomes Scarce When Intelligence Is Cheap">
+  <span class="essay-number">Essay 01</span>
+  <span class="essay-entry-copy">
+    <strong>What Becomes Scarce When Intelligence Is Cheap</strong>
+    <span>Why your manager might outlast you.</span>
+  </span>
+  <time datetime="2026-11-29">29 Nov 2026</time>
+  <span class="essay-arrow" aria-hidden="true">↗</span>
+</a>
 :::
 :::
 

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="title desc">
+  <title id="title">Concentrated and distributed coordination graphs</title>
+  <desc id="desc">Colossus has a central decision maker connected to four implementation areas. Housing has many independent parties connected through approvals, negotiations, and vetoes before producing new homes.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#8c8478"/>
+    </marker>
+    <style>
+      .label{font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.09em;text-transform:uppercase;fill:#716b61}
+      .title{font:400 27px Iowan Old Style,Baskerville,Times New Roman,serif;fill:#22201c}
+      .node{fill:#f4f0e7;stroke:#9b9387;stroke-width:1.3}
+      .core{fill:#728269;stroke:#56644f;stroke-width:1.5}
+      .output{fill:#8f3f2d;stroke:#723124;stroke-width:1.5}
+      .nodeText{font:500 14px system-ui,sans-serif;fill:#39352f;text-anchor:middle;dominant-baseline:middle}
+      .coreText{font:650 15px system-ui,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:middle}
+      .edge{fill:none;stroke:#8c8478;stroke-width:1.25;marker-end:url(#arrow)}
+      .edgeDashed{fill:none;stroke:#8c8478;stroke-width:1.15;stroke-dasharray:5 5;marker-end:url(#arrow)}
+      .metric{font:400 37px Iowan Old Style,Baskerville,Times New Roman,serif;fill:#22201c;text-anchor:middle}
+      .caption{font:500 13px system-ui,sans-serif;fill:#716b61;text-anchor:middle}
+      .divider{stroke:#d8d0c2;stroke-width:1}
+    </style>
+  </defs>
+
+  <rect width="760" height="430" rx="18" fill="#eee8dd"/>
+  <text x="40" y="42" class="label">One narrow objective</text>
+  <text x="40" y="73" class="title">Concentrated authority</text>
+  <text x="420" y="42" class="label">One contested objective</text>
+  <text x="420" y="73" class="title">Distributed authority</text>
+  <line x1="380" y1="28" x2="380" y2="398" class="divider"/>
+
+  <path d="M190 185 L105 132" class="edge"/>
+  <path d="M190 185 L275 132" class="edge"/>
+  <path d="M190 185 L105 240" class="edge"/>
+  <path d="M190 185 L275 240" class="edge"/>
+  <circle cx="190" cy="185" r="45" class="core"/>
+  <text x="190" y="185" class="coreText">xAI</text>
+  <rect x="56" y="100" width="98" height="42" rx="21" class="node"/>
+  <text x="105" y="121" class="nodeText">Facility</text>
+  <rect x="226" y="100" width="98" height="42" rx="21" class="node"/>
+  <text x="275" y="121" class="nodeText">GPUs</text>
+  <rect x="56" y="230" width="98" height="42" rx="21" class="node"/>
+  <text x="105" y="251" class="nodeText">Power</text>
+  <rect x="226" y="230" width="98" height="42" rx="21" class="node"/>
+  <text x="275" y="251" class="nodeText">Network</text>
+  <text x="190" y="333" class="metric">122 days</text>
+  <text x="190" y="360" class="caption">100,000-GPU system</text>
+
+  <path d="M480 132 C535 140 540 175 565 205" class="edgeDashed"/>
+  <path d="M590 115 C590 150 590 173 590 205" class="edgeDashed"/>
+  <path d="M690 132 C640 140 635 175 612 205" class="edgeDashed"/>
+  <path d="M470 245 C510 245 535 238 555 230" class="edgeDashed"/>
+  <path d="M695 245 C660 245 640 238 625 230" class="edgeDashed"/>
+  <path d="M510 326 C545 300 560 270 570 248" class="edgeDashed"/>
+  <path d="M665 326 C632 300 618 270 610 248" class="edgeDashed"/>
+  <rect x="535" y="200" width="110" height="52" rx="26" class="output"/>
+  <text x="590" y="226" class="coreText">New homes</text>
+
+  <rect x="425" y="102" width="110" height="40" rx="20" class="node"/>
+  <text x="480" y="122" class="nodeText">Landowners</text>
+  <rect x="545" y="95" width="90" height="40" rx="20" class="node"/>
+  <text x="590" y="115" class="nodeText">Lenders</text>
+  <rect x="635" y="102" width="110" height="40" rx="20" class="node"/>
+  <text x="690" y="122" class="nodeText">Developers</text>
+  <rect x="415" y="225" width="110" height="40" rx="20" class="node"/>
+  <text x="470" y="245" class="nodeText">Municipality</text>
+  <rect x="640" y="225" width="110" height="40" rx="20" class="node"/>
+  <text x="695" y="245" class="nodeText">Residents</text>
+  <rect x="445" y="316" width="130" height="40" rx="20" class="node"/>
+  <text x="510" y="336" class="nodeText">Regional govt.</text>
+  <rect x="600" y="316" width="130" height="40" rx="20" class="node"/>
+  <text x="665" y="336" class="nodeText">Homeowners</text>
+  <text x="590" y="382" class="caption">Approvals, bargaining, and vetoes</text>
+  <text x="590" y="401" class="caption">lie on the critical path</text>
+</svg>
