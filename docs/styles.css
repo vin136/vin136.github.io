@@ -42,7 +42,7 @@ body {
 body:has(.profile-page) .quarto-title-block,
 body:has(.journal-page) .quarto-title-block,
 body:has(.essays-page) .quarto-title-block {
-  display: none;
+  display: none !important;
 }
 
 main.content {
