@@ -169,7 +169,20 @@ Some ideas deserve two sentences. Others deserve several thousand words.
 
 Preserve my first-person perspective where appropriate. Do not invent personal experiences.
 
-### Step 5: Compress
+### Step 5: Critique and compress
+
+Before presenting a draft for review, perform a separate critic pass.
+
+Ask:
+
+- Is there one clear idea, or have several essays been forced together?
+- Does each section earn its place in the argument?
+- Have I preserved the author's original sentences where they already work?
+- Have I introduced claims, experiences, or certainty that are not in the source material?
+- Does the prose still sound like the author thinking, or has it become generically polished?
+- Are any conceptual leaps clear only because I already know the source material?
+
+Revise the draft in response to the critique before sharing it.
 
 Perform a separate editorial pass after composition.
 
